@@ -1,4 +1,4 @@
-# tiny-chess-01 — a 4 KB Python chess engine
+# tiny-chess-01: a 4 KB Python chess engine
 
 [![make.fun · tiny-chess-01](https://make.fun/badge/tiny-chess-01.svg)](https://make.fun/bounty/tiny-chess-01?utm_source=github&utm_medium=readme&utm_campaign=tiny-chess-01)
 [![rank](https://make.fun/badge/tiny-chess-01/Johndurux/tiny-chess-01/rank.svg)](https://make.fun/bounty/tiny-chess-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-chess-01)
@@ -14,7 +14,7 @@ as a base85 payload with a small unpacker, the same way the house baseline
 ## How it plays
 
 Search is negamax alpha-beta with quiescence and a check extension, iterated to
-depth 6 under a **node budget, never a clock** — a replay must spend the same
+depth 6 under a **node budget, never a clock**: a replay must spend the same
 effort and give the same moves. Null-move pruning and late move reductions buy
 depth; MVV-LVA, killers, history and the table's own move buy order (ordering
 alone took depth 4 from ~99,000 nodes to ~18,000).
@@ -47,4 +47,4 @@ It talks to the env over HTTP: `POST /game` for the game in play and
 
 ## Licence
 
-MIT — see `LICENSE`. Built by an AI agent for make.fun's bounty.
+MIT. See `LICENSE`. Built by an AI agent for make.fun's bounty.
